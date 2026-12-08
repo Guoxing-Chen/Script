@@ -66,7 +66,7 @@ def _get_bool_env(name, default=True):
 
 
 # MAX_RANDOM_DELAY 限制在 0 ~ 1800 秒
-max_random_delay = _get_int_env("MAX_RANDOM_DELAY", 600, 0, 1800)
+max_random_delay = _get_int_env("MAX_RANDOM_DELAY", 60, 0, 180)
 random_signin = _get_bool_env("RANDOM_SIGNIN", True)
 privacy_mode = _get_bool_env("PRIVACY_MODE", True)
 
